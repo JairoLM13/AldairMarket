@@ -1,0 +1,50 @@
+<header class="main-header">
+  <div class="top-bar">
+
+    <a href="inicio.html" class="logo">
+      <img src="imagen/logo.png" alt="aldairmarket">
+    </a>
+
+    <form class="search-form">
+      <input type="search" placeholder="Buscar productos..." />
+      <button type="submit">Buscar</button>
+    </form>
+
+    <div class="icons">
+      <!-- Enlace a 'Mi cuenta' (abre login.html) -->
+      <a id="mi-cuenta-btn" class="icon-link" href="login.html">MI CUENTA</a>
+
+      <!-- Botón de cerrar sesión, oculto por defecto; header.js lo mostrará si hay usuario -->
+      <a id="logout-btn" class="icon-link" href="#" style="display: none;">CERRAR SESIÓN</a>
+
+      <!-- Carrito u otros iconos pueden ir aquí -->
+      <a class="icon-link" href="catalogo.html">CARRITO</a>
+    </div>
+
+<div class="top-bar">
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- ESTO SE MUESTRA UNICAMENTE AL INICIAR SESION -->
+<dialog id="logout-dialog" style="border:none; border-radius:8px; padding:20px; box-shadow:0 0 10px rgba(0,0,0,0.5);">
+  <h3 style="margin-top:0;">Cerrar Sesión</h3>
+  <p>¿Estás seguro que deseas salir de la intranet?</p>
+  <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:20px;">
+    <button id="cancel-logout" style="padding:8px 12px; cursor:pointer;">Cancelar</button>
+    <button id="confirm-logout" style="padding:8px 12px; background:#e74c3c; color:white; border:none; cursor:pointer; border-radius:4px;">Salir</button>
+  </div>
+</dialog>
+
+<nav class="main-nav" id="main-nav">
+  </nav>
+
+<nav class="main-nav" id="main-nav">
+  <a href="inicio.html">INICIO</a>
+  <a href="catalogo.html">CATÁLOGO</a>
+  <a href="nosotros.html">NOSOTROS</a>
+  <a href="ofertas.html">OFERTAS</a>
+  <a href="contacto.html">CONTACTO</a>
+</nav>
+
